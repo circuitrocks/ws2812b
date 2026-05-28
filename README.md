@@ -47,7 +47,7 @@ Install via the Arduino IDE Library Manager (**Sketch → Include Library → Ma
 
 ## Datasheet
 
-[WS2812B datasheet (Worldsemi, PDF)](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf)
+[WS2812B datasheet & pinout (docs.circuit.rocks)](https://docs.circuit.rocks/displays/ws2812b/)
 
 ## Troubleshooting
 
